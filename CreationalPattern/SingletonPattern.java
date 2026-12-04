@@ -1,3 +1,4 @@
+package CreationalPattern;
 
 // Thread Safe (Eager Loading)
 class Singleton {
@@ -42,7 +43,7 @@ class Singleton3 {
     }
 }
 
-// Bill Pugh Singleton
+// Bill Pugh CreationalPattern.Singleton
 class Singleton4 {
     private Singleton4(){}
 
